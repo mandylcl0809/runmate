@@ -133,23 +133,47 @@
       "url": ""
     },
     {
-      "name": "香港測試賓 2027",
-      "date": "2027-02-28",
+      "name": "聯合國兒童基金會HERO RUN PoweRun",
+      "date": "2027-01-02",
       "region": "hk",
-      "type": "half",
-      "distance": "半馬",
+      "type": "5、10、half",
+      "distance": "3公里、5公里、10公里、半馬",
       "location": "香港",
-      "status": "upcoming",
-      "deadline": "",
+      "status": "closed",
+      "deadline": "2026-11-23",
       "url": ""
     },
     {
-      "name": "國內測試賓 2027",
-      "date": "2027-02-28",
+      "name": "中國海岸馬拉松及半馬拉松2027",
+      "date": "2027-02-21",
+      "region": "hk",
+      "type": "half,full",
+      "distance": "半馬,全馬",
+      "location": "hk",
+      "status": "closed",
+      "deadline": "",
+      "url": ""
+    },
+
+    {
+      "name": "The North Face 100香港越野賽2027",
+      "date": "2027-02-21",
+      "region": "hk",
+      "type": "other",
+      "distance": "14公里、27公里、55公里、100公里",
+      "location": "hk",
+      "status": "open",
+      "deadline": "2027-03-12",
+      "url": ""
+    },
+
+    {
+      "name": "無錫馬拉松 2027",
+      "date": "2027-03-21",
       "region": "cn",
       "type": "half",
       "distance": "半馬",
-      "location": "由國",
+      "location": "南京",
       "status": "upcoming",
       "deadline": "",
       "url": ""
@@ -161,6 +185,18 @@
       "type": "half",
       "distance": "半馬",
       "location": "四川省",
+      "status": "upcoming",
+      "deadline": "",
+      "url": ""
+    },
+
+    {
+      "name": "青島馬拉松 2027",
+      "date": "2027-04-18",
+      "region": "cn",
+      "type": "full",
+      "distance": "全馬",
+      "location": "青島",
       "status": "upcoming",
       "deadline": "",
       "url": ""
