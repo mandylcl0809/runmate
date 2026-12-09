@@ -34,6 +34,83 @@
       "url": "https://www.garmin.com.hk/event/2026/garmin-run/information.html"
     },
     {
+      "name": "RMAC沙田10公里經典河畔跑 (2027)",
+      "date": "2027-03-07",
+      "region": "hk",
+      "type": "10k",
+      "distance": "10K",
+      "location": "香港",
+      "status": "upcoming",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/rmac-shatin-10k-classic-riverside-race-2026-2027"
+    },
+    {
+      "name": "四徑超級環迴賽4TUL (2027)",
+      "date": "2027-03-05",
+      "region": "hk",
+      "type": "trail",
+      "distance": "越野",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/4-trails-ultra-loop-4tul-2026-2027"
+    },
+    {
+      "name": "The North Face 100香港越野賽 (2027)",
+      "date": "2027-03-19",
+      "region": "hk",
+      "type": "trail",
+      "distance": "越野",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/the-north-face-100-hong-kong-2026-2027"
+    },
+    {
+      "name": "中國海岸馬拉松及半馬拉松2027",
+      "date": "2027-02-21",
+      "region": "hk",
+      "type": "full half",
+      "distance": "全馬,半馬",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/china-coast-marathon-half-marathon-2027"
+    },
+    {
+      "name": "四聖獸：虎躍 (2027)",
+      "date": "2027-02-14",
+      "region": "hk",
+      "type": "10k trail",
+      "distance": "越野 10k",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/four-sacred-beasts-tiger-leap-2026-2027"
+    },
+    {
+      "name": "The Trail Hub情人節越野賽2027",
+      "date": "2027-02-14",
+      "region": "hk",
+      "type": "trail",
+      "distance": "越野",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/trail-hub-valentines-day-race-2027"
+    },
+    {
+      "name": "大嶼山50越野跑 (2027)",
+      "date": "2027-01-19",
+      "region": "hk",
+      "type": "trail",
+      "distance": "越野",
+      "location": "香港",
+      "status": "open",
+      "deadline": "",
+      "url": "https://hkjogging.com/zh-hant/races/lantau-50-2026-2027"
+    },
+    {
       "name": "2026–2027 香港跨年越野賽",
       "date": "2026-12-31",
       "region": "hk",
