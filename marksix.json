@@ -2,10 +2,12 @@
   "marksix": [
     {
       "date": "2026-12-19",
+      "nextlot":"26/134",
       "name": "",
       "prize": "8,000,000",
       "deadline": "21:15",
       "gold": "1,108,055",
+      "currentlot":"26/133",
       "result": "9,35,37,42,44,46, 43",
       "prevtotal": "54,872,970",
       "first": "1",
