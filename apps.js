@@ -14,6 +14,7 @@ window.HODERS_APPS = [
     desc: "集合數千個經典小遊戲及經典兒歌,隨時離線玩",
     emoji: "💰",
     bg: "#E8833A",
-    url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense"
+    url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
+     img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/sudoku-app.png"
   }
 ];
