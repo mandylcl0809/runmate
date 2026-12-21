@@ -11,6 +11,14 @@ window.HODERS_APPS = [
     img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/daily-expense-1024x500.png"
   },
   {
+    name: "LED字幕機",
+    desc: "把手機變為LED大屏幕, 自訂音樂, 還有倒數計時功能",
+    emoji: "L",
+    bg: "#CF743A",
+    url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
+    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/led-app.png"
+  },
+  {
     name: "懷舊遊戲室",
     desc: "集合數千個經典小遊戲及經典兒歌,隨時離線玩",
     emoji: "💰",
