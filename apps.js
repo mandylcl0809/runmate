@@ -8,7 +8,7 @@ window.HODERS_APPS = [
     emoji: "💰",
     bg: "#E8833A",
     url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
-    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmatemate/daily-expense-1024x500.png"
+    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/daily-expense-1024x500.png"
   },
   {
     name: "懷舊遊戲室",
@@ -16,6 +16,6 @@ window.HODERS_APPS = [
     emoji: "💰",
     bg: "#E8833A",
     url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
-    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmatemate/sudoku-app.png"
+    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/sudoku-app.png"
   }
 ];
