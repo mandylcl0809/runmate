@@ -1,17 +1,17 @@
 {
   "marksix": [
     {
-      "date": "2026-12-22",
-      "nextlot":"26/135",
+      "date": "2026-12-24",
+      "nextlot":"26/136",
       "name": "",
-      "prize": "9,000,000",
+      "prize": "8,000,000",
       "deadline": "21:15",
-      "gold": "4,000,000",
-      "currentlot": "26/134",
-      "result": "4,18,19,38,39,42,17",
-      "prevtotal": "39,625,510",
-      "first": "0.5",
-      "firstprize": "8,000,000",
+      "gold": "",
+      "currentlot": "26/135",
+      "result": "2,19,25,29,33,42,15",
+      "prevtotal": "50,170,113",
+      "first": "1.5",
+      "firstprize": "6,582,660",
       "bets": "10"
     }
   ]
