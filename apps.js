@@ -25,5 +25,14 @@ window.HODERS_APPS = [
     bg: "#E8833A",
     url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
     img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/sudoku-app.png"
+  },
+  {
+    name: "經典拼圖",
+    desc: "數千幅靚圖、20個主題，每日一砌！傳統碎片凹凸相扣，仲可以用自己相片砌圖。",
+    emoji: "",
+    bg: "#a437e0",
+    url: "https://play.google.com/store/apps/details?id=com.hoders.dailyexpense",
+    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/jigsaw-app.png"
   }
+
 ];
