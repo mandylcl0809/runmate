@@ -24,7 +24,7 @@ window.HODERS_APPS = [
     emoji: "💰",
     bg: "#E8833A",
     url: "https://play.google.com/store/apps/details?id=com.hoders.swfarcade",
-    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/sudoku-app.png"
+    img: "https://cdn.jsdelivr.net/gh/mandylcl0809/runmate@main/swfarcade-app.png"
   },
   {
     name: "數獨 - 腦力訓練遊戲",
